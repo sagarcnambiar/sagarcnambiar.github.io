@@ -134,7 +134,7 @@
             <h2 class="section-title" style="margin:7px 0">Have an idea? Let's talk.</h2>
             <p class="section-lead" style="margin:0">Follow me on Instagram and say hello.</p>
           </div>
-          <a class="btn primary" href="https://www.instagram.com/__sagar_c__/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a class="btn primary" href="https://www.instagram.com/__sagar_c___/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
         </div>
       </div>
     </section>

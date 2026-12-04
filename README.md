@@ -66,7 +66,7 @@
 <body>
   <header>
     <nav class="wrap">
-      <a class="logo" href="#home">SAGAR<span>.</span></a>
+      <a class="logo" href="#home">SAGAR C NAMBIAR<span>.</span></a>
       <div class="navlinks">
         <a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
       </div>
